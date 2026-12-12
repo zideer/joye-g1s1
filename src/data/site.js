@@ -7,8 +7,8 @@ export const site = {
   semester: '一年级上学期',
   semesterCode: 'G1-S1',
   schoolYear: '2026—2027 学年',
-  storyCount: 35,
-  chapterCount: 5,
+  storyCount: 49,
+  chapterCount: 7,
   friendCount: 4,
   baseUrl: 'https://zideer.github.io/joye-g1s1',
   repoName: 'joye-g1s1',
@@ -20,17 +20,20 @@ export const site = {
 
 const gradeNames = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级'];
 
+const published = { 'G1-S1': 49 };
+
 export const seriesPlan = gradeNames.flatMap((grade, index) =>
   ['S1', 'S2'].map((half, halfIndex) => {
     const code = `G${index + 1}-${half}`;
-    const done = code === 'G1-S1';
+    const count = published[code] ?? null;
     return {
       code,
       grade,
       semester: `${grade}${halfIndex === 0 ? '上' : '下'}学期`,
-      status: done ? 'done' : 'planned',
-      stories: done ? 35 : null,
-      note: done ? '已发布' : '规划中'
+      status: count ? 'done' : 'planned',
+      stories: count,
+      note: count ? '已发布' : '规划中',
+      countLabel: count ? `${count} 篇` : null
     };
   })
 );

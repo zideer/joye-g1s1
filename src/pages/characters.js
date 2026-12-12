@@ -30,7 +30,7 @@ const profile = (friend, index) => {
         </div>
         <blockquote class="profile__quote">${icon('quote')}<p>“${escapeHTML(friend.quote)}”</p></blockquote>
         <div class="profile__footer">
-          <span class="profile__stories">${friend.id === 'joye' ? '出现在全部 35 篇日记里' : '从第 04 篇起，故事里一直有他'}</span>
+          <span class="profile__stories">${friend.id === 'joye' ? '出现在全部 49 篇日记里' : '从第 04 篇起，故事里一直有他'}</span>
           <a class="text-link" href="#/stories?q=${encodeURIComponent(friend.name)}">在故事里找${friend.name} ${icon('arrowRight')}</a>
         </div>
       </div>
@@ -149,7 +149,7 @@ export const charactersPage = {
           <span class="characters-cta__icon">${icon('sparkle')}</span>
           <div>
             <h2>故事还在继续</h2>
-            <p>一年级下学期，四叶草小队会升上二年级，会遇到新的同桌、新的比赛，还有一颗还没有发芽的小种子。目前先把这 35 篇读完吧。</p>
+            <p>秋天和冬天的同期番外也收进来了，四叶草小队的日子还在继续。先把这 49 篇读完吧。</p>
             <div class="characters-cta__actions">
               <a class="button button--primary" href="#/stories">打开故事书架</a>
               <a class="button button--ghost" href="#/about">了解整个系列 ${icon('arrowRight')}</a>

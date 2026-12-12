@@ -9,7 +9,7 @@ const principles = [
   {
     icon: 'clover',
     title: '原创，是第一原则',
-    text: '青禾小学、于佳宜、王恒之、张依菡、李子默，以及这 35 个故事，都是为这个系列独立创作的。不复制、不模仿、不仿写任何已有儿童文学的人物关系、标志性语言、口头禅与具体情节，也不使用任何已有作品的插画或角色形象。'
+    text: '青禾小学、于佳宜、王恒之、张依菡、李子默，以及这 49 个故事，都是为这个系列独立创作的。不复制、不模仿、不仿写任何已有儿童文学的人物关系、标志性语言、口头禅与具体情节，也不使用任何已有作品的插画或角色形象。'
   },
   {
     icon: 'leaf',
@@ -67,8 +67,8 @@ const sceneGallery = [
 
 const faqs = [
   {
-    q: '为什么目前只有一年级上学期的 35 篇？',
-    a: '这是一个计划跨越十二个学期的长期系列。目前完整创作、完整发布的是 G1-S1。其余学期只做世界观与时间线规划，不会用大纲、占位故事或重复内容冒充已经完成的正文。'
+    q: '为什么目前只有一年级上学期的故事？',
+    a: '这是一个计划跨越十二个学期的长期系列。目前已经写完、发布的是 G1-S1 一年级上学期：49 篇正文，其中 35 篇主线故事、14 篇与主线同期发生的秋天和冬天番外。其余学期只做世界观与时间线规划，不会用大纲、占位故事或重复内容冒充已经完成的正文。'
   },
   {
     q: '网站上的插画是怎么来的？',
@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     q: '可以怎么读？',
-    a: '可以按顺序从第 1 篇读到第 35 篇，也可以按章节、分类或关键词找。更适合亲子共读：读故事，聊两个问题，然后让孩子自己说说，他今天有没有也遇到类似的一小步。'
+    a: '可以按顺序从第 1 篇读到第 49 篇，也可以按章节、分类或关键词找。第 36—49 篇是与主线同期发生的秋天和冬天番外，日期会与前面的故事交错。更适合亲子共读：读故事，聊两个问题，然后让孩子自己说说，他今天有没有也遇到类似的一小步。'
   }
 ];
 
@@ -94,9 +94,9 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《于佳宜的成长日记》是一套原创中文儿童校园成长故事。第一册记录六岁女孩于佳宜在一年级上学期的 35 天。</p>
+            <p class="about-hero__lead">《于佳宜的成长日记》是一套原创中文儿童校园成长故事。第一册记录六岁女孩于佳宜在一年级上学期的 49 篇日记。</p>
             <div class="about-hero__meta">
-              <span>${icon('book')} G1-S1 · 35 篇</span>
+              <span>${icon('book')} G1-S1 · 49 篇</span>
               <span>${icon('user')} 6—8 岁 · 亲子共读 / 独立阅读</span>
               <span>${icon('clover')} 青禾小学 · 2026—2027 学年</span>
             </div>
@@ -178,8 +178,8 @@ export const aboutPage = {
         <section class="about-section" id="catalog">
           <div class="about-section__head">
             <p class="eyebrow"><span class="eyebrow__line"></span>G1-S1 完整目录</p>
-            <h2>35 篇，一次看完</h2>
-            <p>五个章节，每章七个小故事。点开任意一章，可以直接进入那一篇。</p>
+            <h2>49 篇，一次看完</h2>
+            <p>七个章节，每章七个小故事。第 6、7 章是与主线同期发生的秋天和冬天番外；点开任意一章，可以直接进入那一篇。</p>
           </div>
           ${catalog()}
         </section>
@@ -188,7 +188,7 @@ export const aboutPage = {
           <div class="about-section__head">
             <p class="eyebrow"><span class="eyebrow__line"></span>长期计划</p>
             <h2>十二个学期，四百二十个小故事</h2>
-            <p>从一年级到六年级，每年上下两个学期。每一学期 35 篇，跟着佳宜和朋友们一起长大。</p>
+            <p>从一年级到六年级，每年上下两个学期。每学期都有一组故事，跟着佳宜和朋友们一起长大。</p>
           </div>
           <div class="series-plan">
             ${seriesPlan
@@ -196,7 +196,7 @@ export const aboutPage = {
                 (semester) => `<div class="series-plan__item ${semester.status === 'done' ? 'is-done' : ''}">
                   <span class="series-plan__code">${semester.code}</span>
                   <span class="series-plan__name">${semester.semester}</span>
-                  <span class="series-plan__status">${semester.status === 'done' ? '已发布 · 35 篇' : '规划中'}</span>
+                  <span class="series-plan__status">${semester.note}${semester.countLabel ? ` · ${semester.countLabel}` : ''}</span>
                 </div>`
               )
               .join('')}

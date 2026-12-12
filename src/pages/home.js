@@ -120,13 +120,13 @@ const storyEntrance = () => `
   <section class="section story-entrance" id="stories">
     <div class="section-heading section-heading--split">
       <div>
-        <p class="eyebrow"><span class="eyebrow__line"></span>35 篇小日记</p>
+        <p class="eyebrow"><span class="eyebrow__line"></span>49 篇小日记</p>
         <h2>整个学期，一眼看见</h2>
         <p>从第一天的书包，到冬天窗台上的小葵。每一个小格子，都是一天。</p>
       </div>
       <a class="text-link" href="#/stories">进入全部故事 ${icon('arrowRight')}</a>
     </div>
-    <div class="story-wall" aria-label="35 篇故事快速导航">
+    <div class="story-wall" aria-label="49 篇故事快速导航">
       ${stories.map((story) => miniStoryCard(story)).join('')}
     </div>
     <div class="story-entrance__bottom">
@@ -154,9 +154,9 @@ const storyEntrance = () => `
 const chapterNav = () => `
   <section class="section chapters-preview" id="chapters">
     <div class="section-heading">
-      <p class="eyebrow"><span class="eyebrow__line"></span>五个章节</p>
-      <h2>一年级上学期，分成五段小路</h2>
-      <p>每一段都有自己的天气、问题和长大一点点的地方。</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>七个章节</p>
+      <h2>一年级上学期，分成七段小路</h2>
+      <p>每一段都有自己的天气、问题和长大一点点的地方。第 6、7 章是同期发生的番外。</p>
     </div>
     <div class="chapter-grid">
       ${chapters

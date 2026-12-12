@@ -74,7 +74,7 @@ export const footer = () => `
       <div class="site-footer__links">
         <div>
           <h2>翻开日记</h2>
-          <a href="#/stories">全部 35 篇</a>
+          <a href="#/stories">全部 49 篇</a>
           <a href="#/chapters/1">按章节阅读</a>
           <a href="#/stories?view=favorites">我的收藏</a>
         </div>
@@ -88,7 +88,7 @@ export const footer = () => `
           <h2>这一册</h2>
           <span>一年级上学期 · G1-S1</span>
           <span>2026—2027 学年</span>
-          <span>35 篇 · 5 个章节</span>
+          <span>49 篇 · 7 个章节</span>
         </div>
       </div>
 

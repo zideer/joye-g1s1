@@ -75,7 +75,7 @@ const renderResults = (state) => {
 
 export const storiesPage = {
   title: '全部故事',
-  description: '一年级上学期的全部 35 篇成长日记，可按关键词、分类、章节、阅读状态筛选，也可以查看你的收藏。',
+  description: '一年级上学期的全部 49 篇成长日记，可按关键词、分类、章节、阅读状态筛选，也可以查看你的收藏。',
   render: (route) => {
     const state = normalizeState(route.query);
     const { countHTML, gridHTML } = renderResults(state);
@@ -84,7 +84,7 @@ export const storiesPage = {
         <section class="page-hero page-hero--stories">
           <div class="page-shell">
             <div class="page-hero__text">
-              <p class="eyebrow"><span class="eyebrow__line"></span>G1-S1 · 35 篇</p>
+              <p class="eyebrow"><span class="eyebrow__line"></span>G1-S1 · 49 篇</p>
               <h1>故事书架</h1>
               <p>从八月末到一月的最后一天。可以顺着读，也可以只找今天想看的那个名字。</p>
             </div>

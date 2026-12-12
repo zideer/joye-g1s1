@@ -68,6 +68,34 @@ export const chapters = [
     alt: '冬日的教室窗台上放着一盆小芽，四个孩子围在旁边微笑',
     color: '#5E8B7D',
     soft: '#E9F2EF'
+  },
+  {
+    id: 6,
+    title: '秋天，校园里的小秘密',
+    range: '36—42',
+    storyIds: [36, 37, 38, 39, 40, 41, 42],
+    dateRange: '2026 年 9 月 — 10 月',
+    theme: '与上学期同期发生的秋日故事',
+    intro:
+      '桂花香从操场飘来，银杏叶落进观察本，秋游那天佳宜走在最后。发生在这个秋天的小事，和前面的日记并肩放着。',
+    cover: 'images/placeholder.svg',
+    alt: '插图占位：秋天的校园，金黄的落叶落在教室窗台上',
+    color: '#B98A3E',
+    soft: '#FBF0D7'
+  },
+  {
+    id: 7,
+    title: '冬天，那些暖暖的小事',
+    range: '43—49',
+    storyIds: [43, 44, 45, 46, 47, 48, 49],
+    dateRange: '2026 年 11 月 — 2027 年 1 月',
+    theme: '与上学期同期发生的冬日故事',
+    intro:
+      '玻璃上的霜花、元旦的彩带、期末的一分钟。寒冷日子里，总有一些小事悄悄把人焐热。',
+    cover: 'images/placeholder.svg',
+    alt: '插图占位：冬天的走廊，阳光落在结着霜花的玻璃上',
+    color: '#5E8B7D',
+    soft: '#E9F2EF'
   }
 ];
 
