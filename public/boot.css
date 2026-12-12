@@ -57,11 +57,13 @@ body {
 .boot-book {
   position: absolute;
   left: 50%;
-  bottom: calc(50% + 1.1rem);
-  width: 92px;
-  height: 64px;
-  transform: translateX(-50%);
-  perspective: 700px;
+  bottom: calc(50% + 1rem);
+  width: 64px;
+  height: 44px;
+  margin-left: -30px;
+  perspective: 520px;
+  transform-origin: 50% 100%;
+  animation: boot-book-settle 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
 
 .boot-book__back {
@@ -69,25 +71,25 @@ body {
   inset: 0;
   overflow: hidden;
   border: 1px solid rgba(141, 115, 93, 0.25);
-  border-radius: 4px 12px 12px 4px;
+  border-radius: 3px 9px 9px 3px;
   background: #fffdf8;
-  box-shadow: 0 14px 28px -16px rgba(82, 63, 46, 0.55);
+  box-shadow: 0 10px 18px -12px rgba(82, 63, 46, 0.55);
 }
 
 .boot-book__back::before {
   content: "";
   position: absolute;
-  inset: 10px 14px;
-  background: repeating-linear-gradient(to bottom, rgba(141, 115, 93, 0.22) 0 1px, transparent 1px 8px);
+  inset: 7px 10px;
+  background: repeating-linear-gradient(to bottom, rgba(141, 115, 93, 0.22) 0 1px, transparent 1px 6px);
 }
 
 .boot-book__page {
   position: absolute;
   inset: 0;
   border: 1px solid rgba(141, 115, 93, 0.3);
-  border-radius: 4px 12px 12px 4px;
+  border-radius: 3px 9px 9px 3px;
   background: linear-gradient(135deg, #f3d99b, #e9c77f);
-  box-shadow: 0 14px 28px -14px rgba(110, 88, 71, 0.7);
+  box-shadow: 0 10px 18px -10px rgba(110, 88, 71, 0.7);
   transform-origin: left center;
   transform-style: preserve-3d;
   animation: boot-page-flip 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
@@ -100,17 +102,31 @@ body {
   display: grid;
   place-items: center;
   color: rgba(110, 88, 71, 0.5);
-  font-size: 1.1rem;
+  font-size: 0.78rem;
 }
 
 .boot-book__spine {
   position: absolute;
-  left: -5px;
-  top: 5px;
-  bottom: 5px;
-  width: 10px;
+  left: -4px;
+  top: 4px;
+  bottom: 4px;
+  width: 8px;
   border-radius: 999px;
   background: linear-gradient(90deg, #6e5847, #8d735d);
+}
+
+@keyframes boot-book-settle {
+  0%,
+  12% {
+    transform: translateX(0) rotate(-8deg);
+  }
+  55%,
+  72% {
+    transform: translateX(34px) rotate(-8deg);
+  }
+  100% {
+    transform: translateX(0) rotate(-8deg);
+  }
 }
 
 @keyframes boot-page-flip {
@@ -128,8 +144,13 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .boot-book {
+    animation: none;
+    transform: rotate(-8deg);
+  }
+
   .boot-book__page {
     animation: none;
-    transform: rotateY(-28deg);
+    transform: none;
   }
 }
