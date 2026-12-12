@@ -154,9 +154,9 @@ const storyEntrance = () => `
 const chapterNav = () => `
   <section class="section chapters-preview" id="chapters">
     <div class="section-heading">
-      <p class="eyebrow"><span class="eyebrow__line"></span>七个章节</p>
-      <h2>一年级上学期，分成七段小路</h2>
-      <p>每一段都有自己的天气、问题和长大一点点的地方。第 6、7 章是同期发生的番外。</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>五个章节</p>
+      <h2>一年级上学期，分成五段小路</h2>
+      <p>每一段都有自己的天气、问题和长大一点点的地方。</p>
     </div>
     <div class="chapter-grid">
       ${chapters

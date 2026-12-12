@@ -149,7 +149,7 @@ export const charactersPage = {
           <span class="characters-cta__icon">${icon('sparkle')}</span>
           <div>
             <h2>故事还在继续</h2>
-            <p>秋天和冬天的同期番外也收进来了，四叶草小队的日子还在继续。先把这 49 篇读完吧。</p>
+            <p>秋天和冬天的故事也按日期排进来了，四叶草小队的日子还在继续。先把这 49 篇读完吧。</p>
             <div class="characters-cta__actions">
               <a class="button button--primary" href="#/stories">打开故事书架</a>
               <a class="button button--ghost" href="#/about">了解整个系列 ${icon('arrowRight')}</a>

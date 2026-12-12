@@ -8,7 +8,7 @@ export const site = {
   semesterCode: 'G1-S1',
   schoolYear: '2026—2027 学年',
   storyCount: 49,
-  chapterCount: 7,
+  chapterCount: 5,
   friendCount: 4,
   baseUrl: 'https://zideer.github.io/joye-g1s1',
   repoName: 'joye-g1s1',

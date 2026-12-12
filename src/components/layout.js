@@ -88,7 +88,7 @@ export const footer = () => `
           <h2>这一册</h2>
           <span>一年级上学期 · G1-S1</span>
           <span>2026—2027 学年</span>
-          <span>49 篇 · 7 个章节</span>
+          <span>49 篇 · 5 个章节</span>
         </div>
       </div>
 

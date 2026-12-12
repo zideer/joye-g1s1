@@ -44,7 +44,7 @@ for (const story of stories) {
   seen.add(story.id);
   if (!story.title || !story.summary) errors.push('缺少标题或摘要');
   if (!story.date || Number.isNaN(new Date(story.date).getTime())) errors.push('日期无效');
-  if (!Number.isInteger(story.chapter) || story.chapter < 1 || story.chapter > 7) errors.push('篇章无效');
+  if (!Number.isInteger(story.chapter) || story.chapter < 1 || story.chapter > 5) errors.push('篇章无效');
   if (!categories.has(story.category)) errors.push('分类无效');
   if (!Array.isArray(story.keywords) || story.keywords.length < 3) errors.push('关键词少于 3 个');
   if (!story.cover || !story.cover.src || !story.cover.alt || !story.cover.description) errors.push('插画信息不完整');
@@ -85,14 +85,12 @@ if (stories.length !== 49) {
   if (stories.length > 0) hasWarning = true;
 }
 
-const mainDates = dates.filter((entry) => entry.id <= 35);
-for (let index = 1; index < mainDates.length; index += 1) {
-  if (new Date(mainDates[index].date) < new Date(mainDates[index - 1].date)) {
-    console.log(`\n时间线警告：第 ${mainDates[index].id} 篇日期早于第 ${mainDates[index - 1].id} 篇`);
+for (let index = 1; index < dates.length; index += 1) {
+  if (new Date(dates[index].date) < new Date(dates[index - 1].date)) {
+    console.log(`\n时间线警告：第 ${dates[index].id} 篇日期早于第 ${dates[index - 1].id} 篇`);
     hasWarning = true;
   }
 }
-console.log('\n说明：第 36—49 篇为上学期同期番外，日期与主线交错，不参与编号顺序检查。');
 
 const friendCoverage = Object.fromEntries(
   friendNames.map((name) => [
