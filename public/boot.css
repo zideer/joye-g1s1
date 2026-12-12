@@ -57,11 +57,11 @@ body {
 .boot-book {
   position: absolute;
   left: 50%;
-  bottom: calc(50% + 1rem);
-  width: 64px;
-  height: 44px;
-  margin-left: -30px;
-  perspective: 520px;
+  bottom: calc(50% + 1.35rem);
+  width: 48px;
+  height: 68px;
+  margin-left: -22px;
+  perspective: 900px;
   transform-origin: 50% 100%;
   animation: boot-book-settle 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
 }
@@ -79,8 +79,8 @@ body {
 .boot-book__back::before {
   content: "";
   position: absolute;
-  inset: 7px 10px;
-  background: repeating-linear-gradient(to bottom, rgba(141, 115, 93, 0.22) 0 1px, transparent 1px 6px);
+  inset: 9px 9px;
+  background: repeating-linear-gradient(to bottom, rgba(141, 115, 93, 0.22) 0 1px, transparent 1px 7px);
 }
 
 .boot-book__page {
@@ -118,14 +118,14 @@ body {
 @keyframes boot-book-settle {
   0%,
   12% {
-    transform: translateX(0) rotate(-8deg);
+    transform: translateX(0);
   }
   55%,
   72% {
-    transform: translateX(34px) rotate(-8deg);
+    transform: translateX(22px);
   }
   100% {
-    transform: translateX(0) rotate(-8deg);
+    transform: translateX(0);
   }
 }
 
@@ -146,7 +146,6 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .boot-book {
     animation: none;
-    transform: rotate(-8deg);
   }
 
   .boot-book__page {
