@@ -17,7 +17,7 @@ const categories = new Set([
   'season'
 ]);
 
-const friendNames = ['王恒之', '李梓墨', '张一瀚'];
+const friendNames = ['王恒之', '张依菡', '李子默'];
 const countHan = (text) => (text.match(/[\u4e00-\u9fa5]/g) || []).length;
 
 const stories = [];

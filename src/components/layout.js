@@ -1,3 +1,4 @@
+import { asset } from '../utils/asset.js';
 import { icon } from '../utils/icons.js';
 import { favoriteCount, fontScaleLabel } from '../utils/storage.js';
 
@@ -42,7 +43,7 @@ export const header = (routePath = '/') => `
       </nav>
 
       <div class="site-header__tools">
-        <button class="font-cycle" type="button" data-font-cycle title="切换正文阅读字号" aria-label="切换正文阅读字号">
+        <button class="font-cycle" type="button" data-font-cycle title="点击放大正文字号" aria-label="点击放大正文字号">
           ${icon('font')}<span data-font-label>${fontScaleLabel()}</span>
         </button>
         <a class="button button--tiny" href="#/stories/1">从第 1 篇读起</a>
@@ -59,6 +60,14 @@ export const footer = () => `
         <div>
           <strong>于佳宜的成长日记</strong>
           <p>一个六岁女孩和她三个好朋友的 35 个小故事。</p>
+        </div>
+      </div>
+
+      <div class="site-footer__dad-note">
+        <img src="${asset('images/characters/dad.webp')}" alt="佳宜爸爸" width="900" height="1200" loading="lazy" />
+        <div>
+          <strong>佳宜爸爸的话</strong>
+          <p>这些日记，是佳宜长大的痕迹。爸爸只是站在旁边，看见它们发生。</p>
         </div>
       </div>
 

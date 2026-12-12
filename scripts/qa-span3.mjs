@@ -21,7 +21,7 @@ await page.evaluate(() => {
   ];
   for (const [name, extra] of variants) {
     const span = document.createElement('span');
-    span.textContent = `李梓墨 ${name}`;
+    span.textContent = `张依菡 ${name}`;
     span.style.cssText = `display:inline-block;position:static;transform:none;background:#fffdf8;color:#6b4fa0;font-size:10.88px;font-weight:700;line-height:19.04px;padding:3.2px 10.4px;border-radius:999px;${extra}`;
     box.appendChild(span);
   }

@@ -1,36 +1,36 @@
 export default {
   id: 6,
-  title: '李梓墨的秘密本子',
+  title: '张依菡的秘密本子',
   date: '2026-09-08',
   chapter: 1,
   category: 'friendship',
-  keywords: ['李梓墨', '观察', '本子', '隐私', '朋友'],
+  keywords: ['张依菡', '观察', '本子', '隐私', '朋友'],
   summary:
-    '前排的李梓墨总在一个棕色本子上写写画画。佳宜好奇得不得了，差点偷偷去看。本子里到底藏着什么？',
+    '前排的张依菡总在一个棕色本子上写写画画。佳宜好奇得不得了，差点偷偷去看。本子里到底藏着什么？',
   cover: {
     src: 'images/stories/06.webp',
-    alt: '午后的课桌旁，李梓墨把棕色观察本翻开给佳宜看，本子上画着云和叶子',
+    alt: '午后的课桌旁，张依菡把棕色观察本翻开给佳宜看，本子上画着云和叶子',
     description:
-      '午休时分的教室，李梓墨把棕色封面的本子摊在桌上，页面上是手绘的云朵、叶子和蚂蚁；佳宜凑近看，眼睛里充满惊喜；窗外阳光柔和。',
+      '午休时分的教室，张依菡把棕色封面的本子摊在桌上，页面上是手绘的云朵、叶子和蚂蚁；佳宜凑近看，眼睛里充满惊喜；窗外阳光柔和。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, quiet afternoon in a Chinese first-grade classroom. A thoughtful six-year-old Chinese girl (Zimo: two low black braids with red hair ties, lavender cardigan, white dress) sits at a desk showing a small brown sketchbook to another girl (Joye: shoulder-length black hair, yellow star hairpin, yellow pinafore dress) who leans in with delighted curious eyes. The open sketchbook pages show gentle pencil drawings of clouds, a leaf, a line of ants and tiny classmates, with no letters or words. Soft sunlight, calm friendly mood. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, quiet afternoon in a Chinese first-grade classroom. A thoughtful six-year-old Chinese girl (Yihan: two low black braids with red hair ties, lavender cardigan, white dress) sits at a desk showing a small brown sketchbook to another girl (Joye: shoulder-length black hair, yellow star hairpin, yellow pinafore dress) who leans in with delighted curious eyes. The open sketchbook pages show gentle pencil drawings of clouds, a leaf, a line of ants and tiny classmates, with no letters or words. Soft sunlight, calm friendly mood. 4:3 composition, high quality."
   },
   body: [
-    '我前面的座位，坐着李梓墨。',
+    '我前面的座位，坐着张依菡。',
     '她说话轻轻的，走路也轻轻的。课间大家都在跑，她常常坐在座位上，抱着一个棕色封面的本子。',
     '那个本子不大，还没有我的语文书宽。她写字的时候，整个人都快趴到本子上了。',
     '我很好奇。',
     '有一天午休，她又在本子上写。我假装捡橡皮，伸长脖子看了一眼。',
     '本子上有一朵云，旁边还画着几条弯弯的线。',
-    '李梓墨突然把本子合上了。',
+    '张依菡突然把本子合上了。',
     '“你在看什么？”她问。',
     '我的脸一下红了：“没、没什么。”',
     '她把本子抱在怀里，看着我。我赶紧低下头，假装橡皮很难捡。',
     '整个午休，我都没敢再抬头。',
-    '下午第一节课前，我终于忍不住了。我小声说：“李梓墨，对不起。我刚才想偷看你的本子。”',
+    '下午第一节课前，我终于忍不住了。我小声说：“张依菡，对不起。我刚才想偷看你的本子。”',
     '她愣了一下。',
     '“我不是故意的，”我说，“我就是太好奇了。你的本子里是不是藏着一个秘密？”',
-    '李梓墨看着我，过了一会儿，她轻轻笑了一下：“不是秘密。”',
+    '张依菡看着我，过了一会儿，她轻轻笑了一下：“不是秘密。”',
     '她把本子放到我们两张课桌中间，翻开第一页。',
     '“你想看吗？”',
     '我点点头，又赶紧补充：“你不想给我看也没关系。”',
@@ -40,44 +40,44 @@ export default {
     '第二页是一片叶子。叶脉画得清清楚楚，像地图上的小路。',
     '第三页是窗台上的蚂蚁。她画了七只，每一只搬的东西都不一样：有面包屑、有小米粒，还有一只什么也没搬，在旁边转圈。',
     '我笑了：“这只为什么空着手？”',
-    '李梓墨说：“它可能在指挥交通。”',
+    '张依菡说：“它可能在指挥交通。”',
     '再往后，我看见了我们班的人。',
     '有一个扎着歪辫子的女孩在举手，头上别着一颗星星——那是我。',
     '还有一个戴眼镜的男孩，额前一撮头发翘着，像一根小草。那是王恒之。',
-    '最后一页画着一张很大的嘴，旁边画了几条往外跑的波浪线。我一看就知道，那是张一瀚在说话。',
+    '最后一页画着一张很大的嘴，旁边画了几条往外跑的波浪线。我一看就知道，那是李子默在说话。',
     '“你把我们都画下来了。”我说。',
-    '李梓墨有点不好意思：“画得不像。”',
+    '张依菡有点不好意思：“画得不像。”',
     '“像！”我说，“你画的王恒之，连他的头发翘起来的方向都对。”',
     '我问她：“你为什么要记这些？”',
     '她想了想，说：“好玩的事太小了。不记下来，过几天就跑了。”',
     '我看着本子，忽然觉得她像一个收集小东西的人。别人跑过去就忘掉的云、叶子和蚂蚁，她都悄悄收起来了。',
     '翻到中间，有一页只画了一道弯弯的线，别的什么也没有。',
     '我问：“这是什么？”',
-    '李梓墨说：“那天我想画风，可是画不出来。画着画着，就变成一根面条了。”',
+    '张依菡说：“那天我想画风，可是画不出来。画着画着，就变成一根面条了。”',
     '我说：“风本来就没有样子。它可以是一条线，吹起一片叶子。”',
     '她看着我，眼睛亮了一下。',
     '她拿起铅笔，在“面条”旁边画了一片小叶子，叶子被线托着，像在飞。',
     '“这样就像风了。”她说。',
     '那天下午，我们也一起观察了一件事。',
     '阳光从窗户照进来，在地上画出一块亮亮的方块。我写字的时候，它慢慢移到了桌子腿上。',
-    '李梓墨撕下一小张纸递给我：“你写下来吧。”',
+    '张依菡撕下一小张纸递给我：“你写下来吧。”',
     '我想了想，写：“太阳的影子会走路，走得很慢，但是一直没停。”',
-    '李梓墨看了，说：“这句好。”',
+    '张依菡看了，说：“这句好。”',
     '她把那张纸夹进了本子里。',
     '从那天起，我们成了观察搭档。',
     '她负责画，我负责说。有时候我们什么都不说，就一起看窗外。',
     '我发现，原来教室里有那么多小东西，以前我都没有看见。'
   ],
   reflection:
-    '我差点偷看了李梓墨的本子。她没有生气，还主动给我看里面的大鱼云和蚂蚁。我记住了：朋友的东西要先问；朋友愿意给你看，是信任，不是应该。我也想有一本自己的观察本，和她的本子做邻居，就从明天开始。',
+    '我差点偷看了张依菡的本子。她没有生气，还主动给我看里面的大鱼云和蚂蚁。我记住了：朋友的东西要先问；朋友愿意给你看，是信任，不是应该。我也想有一本自己的观察本，和她的本子做邻居，就从明天开始。',
   questions: [
     {
-      q: '李梓墨的棕色本子里都记了些什么？',
+      q: '张依菡的棕色本子里都记了些什么？',
       a: '像大鱼的云、叶子的纹路、搬东西的蚂蚁、同学的样子，还有每天看见的小事。家长提示：可以准备一本“观察本”，和孩子一起记下今天看到的一件小事。'
     },
     {
       q: '佳宜差点做错了什么？后来她是怎么做的？',
-      a: '她差点没经过同意就偷看本子；后来主动道歉，李梓墨也愿意把本子给她看。家长提示：借这个机会和孩子聊聊“隐私”：别人的本子、书包、手机，都要先问。'
+      a: '她差点没经过同意就偷看本子；后来主动道歉，张依菡也愿意把本子给她看。家长提示：借这个机会和孩子聊聊“隐私”：别人的本子、书包、手机，都要先问。'
     }
   ]
 };

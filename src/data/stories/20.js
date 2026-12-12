@@ -4,37 +4,37 @@ export default {
   date: '2026-11-06',
   chapter: 3,
   category: 'emotion',
-  keywords: ['等待', '失落', '李梓墨', '误会', '沟通'],
+  keywords: ['等待', '失落', '张依菡', '误会', '沟通'],
   summary:
-    '放学后，李梓墨说“等我一下”，佳宜就在梧桐路口一直等。天慢慢暗了，路口的人一个个走掉。被朋友落下的感觉，像口袋里装了一块小石头。',
+    '放学后，张依菡说“等我一下”，佳宜就在梧桐路口一直等。天慢慢暗了，路口的人一个个走掉。被朋友落下的感觉，像口袋里装了一块小石头。',
   cover: {
     src: 'images/stories/20.webp',
     alt: '黄昏的梧桐路口，佳宜背着书包站在树下，美术教室窗口有个小小的身影在挥手',
     description:
-      '傍晚的校门口梧桐路口：佳宜背着姜黄色书包，独自站在大树下张望；远处教学楼美术教室的窗口，李梓墨正贴着玻璃挥手；路灯刚亮，地上有长长的影子，氛围安静而微微伤感。',
+      '傍晚的校门口梧桐路口：佳宜背着姜黄色书包，独自站在大树下张望；远处教学楼美术教室的窗口，张依菡正贴着玻璃挥手；路灯刚亮，地上有长长的影子，氛围安静而微微伤感。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, late autumn dusk at the tree-lined corner outside a Chinese elementary school. Joye (shoulder-length black hair, yellow star hairpin, yellow pinafore dress, mustard-yellow backpack) stands alone under a plane tree, looking toward the school gate, a small sad but hopeful expression. In a distant art-room window, Zimo (two low braids, lavender cardigan) presses her hand to the glass and waves, too far away to be noticed. Streetlights just turning on, long shadows, fallen leaves, soft blue-orange dusk, tender melancholic mood. No text, no letters, no words. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, late autumn dusk at the tree-lined corner outside a Chinese elementary school. Joye (shoulder-length black hair, yellow star hairpin, yellow pinafore dress, mustard-yellow backpack) stands alone under a plane tree, looking toward the school gate, a small sad but hopeful expression. In a distant art-room window, Yihan (two low braids, lavender cardigan) presses her hand to the glass and waves, too far away to be noticed. Streetlights just turning on, long shadows, fallen leaves, soft blue-orange dusk, tender melancholic mood. No text, no letters, no words. 4:3 composition, high quality."
   },
   body: [
-    '每天放学，我们四个人一起走到校门口的梧桐路口。我妈妈和李梓墨的妈妈都在那里等。',
-    '今天下午最后一节是美术课。下课前，美术老师请李梓墨帮忙把两个画架搬回美术教室。',
-    '李梓墨收起本子的时候，对我说：“你等我一下，我放好画架就来。”',
+    '每天放学，我们四个人一起走到校门口的梧桐路口。我妈妈和张依菡的妈妈都在那里等。',
+    '今天下午最后一节是美术课。下课前，美术老师请张依菡帮忙把两个画架搬回美术教室。',
+    '张依菡收起本子的时候，对我说：“你等我一下，我放好画架就来。”',
     '我说：“好。”',
-    '放学路队走到校门口，王恒之和张一瀚在梧桐路口停下来。我也停下来。',
-    '张一瀚问：“走不走？”',
-    '“我等李梓墨。”我说。',
+    '放学路队走到校门口，王恒之和李子默在梧桐路口停下来。我也停下来。',
+    '李子默问：“走不走？”',
+    '“我等张依菡。”我说。',
     '“她不是去美术教室了吗？那里绕一大圈。”',
     '“她说让我等。”',
     '王恒之看了看表：“那我们陪你等一会儿。”',
     '我们三个站在树下。刚放学的时候，路口很热闹，全是家长和小朋友。后来人慢慢少了，卖烤红薯的叔叔也推着车走了。',
-    '张一瀚的妈妈来了电话。他接起来说：“马上马上。”挂了电话，他问我：“你妈妈呢？”',
+    '李子默的妈妈来了电话。他接起来说：“马上马上。”挂了电话，他问我：“你妈妈呢？”',
     '“她可能堵车。”我说。',
     '“那我先走啦。你别等了，她肯定从美术教室直接回家了。”',
-    '王恒之的爸爸也来了。他走之前说：“要不要我帮你打个电话给李梓墨妈妈？”',
+    '王恒之的爸爸也来了。他走之前说：“要不要我帮你打个电话给张依菡妈妈？”',
     '我摇摇头：“不用。她让我等。”',
     '其实我也不知道自己在坚持什么。',
     '又过了一会儿，我妈妈来了。她看见我一个人站在树下，问：“你的朋友们呢？”',
-    '“李梓墨让我等她。”',
+    '“张依菡让我等她。”',
     '“她可能在美术教室忘了时间。我们去看看？”',
     '“不用。”我说，“她说了会来。”',
     '妈妈陪我等到路口的路灯亮了。',
@@ -44,7 +44,7 @@ export default {
     '我不是生她的气。',
     '我是有点怕——怕她找到了更好玩的事，就不想和我一起走了。',
     '晚上写作业的时候，我一直在想：她现在在干什么？她会不会已经回家了？她有没有想起我？',
-    '第二天早上，我到教室的时候，李梓墨已经在座位上了。',
+    '第二天早上，我到教室的时候，张依菡已经在座位上了。',
     '她看见我，马上站起来，手里拿着一张纸。',
     '“于佳宜，对不起。”她说。',
     '她把纸递给我。纸上画着一扇窗户，窗户里有一个扎着两条辫子的女孩在挥手。窗户外面，有一棵大树，树下站着一个背姜黄色书包的小女孩。',
@@ -64,10 +64,10 @@ export default {
     '“下次，如果你要晚一点，就让人告诉我一声。”我说。',
     '“好。”她说，“如果我说‘等我’，我就一定会回来。如果我回不来，我就找老师借电话。”',
     '“那我也一样。”',
-    '王恒之和张一瀚凑过来。张一瀚说：“昨天我们以为你妈妈接走你了。下次我们走的时候，也跟你说一声。”',
+    '王恒之和李子默凑过来。李子默说：“昨天我们以为你妈妈接走你了。下次我们走的时候，也跟你说一声。”',
     '王恒之说：“这个可以加进小队规则：谁先走，要告诉还在等的人。”',
-    '李梓墨拿出队卡，在背面写了一条新规则。',
-    '放学的时候，李梓墨收拾得很快。她背着书包跑到我桌边：“今天我先说——等我一下，我马上就来！”',
+    '张依菡拿出队卡，在背面写了一条新规则。',
+    '放学的时候，张依菡收拾得很快。她背着书包跑到我桌边：“今天我先说——等我一下，我马上就来！”',
     '“好。”我说。',
     '这一次，她真的马上就来了。',
     '我们一起走到梧桐路口。夕阳把我们的影子拉得很长，两个影子并排，谁也没有落下。',
@@ -75,14 +75,14 @@ export default {
     '等到了，路就变短了。'
   ],
   reflection:
-    '昨天我在树下等，李梓墨在窗户里等，我们谁也没看见谁。我心里那块小石头，今天被一张画拿走了。下次她再说“等我”，我还是会等；不过我们约好了，如果来不了，一定要想办法告诉对方。那块小石头，现在不见了。',
+    '昨天我在树下等，张依菡在窗户里等，我们谁也没看见谁。我心里那块小石头，今天被一张画拿走了。下次她再说“等我”，我还是会等；不过我们约好了，如果来不了，一定要想办法告诉对方。那块小石头，现在不见了。',
   questions: [
     {
       q: '佳宜为什么一直站在梧桐路口等？她等到了吗？',
-      a: '因为李梓墨说“等我一下，我放好画架就来”。佳宜一直等到路灯亮了，李梓墨也没有来，后来妈妈陪她回家了。家长提示：先接住孩子的失落，不急着评判谁对谁错。'
+      a: '因为张依菡说“等我一下，我放好画架就来”。佳宜一直等到路灯亮了，张依菡也没有来，后来妈妈陪她回家了。家长提示：先接住孩子的失落，不急着评判谁对谁错。'
     },
     {
-      q: '李梓墨为什么没有回来？她们后来是怎么解开误会的？',
+      q: '张依菡为什么没有回来？她们后来是怎么解开误会的？',
       a: '她被老师留下洗画笔，以为佳宜已经跟妈妈走了；她从美术教室窗户看见树下有人，还挥了手。第二天她把画拿给佳宜看，两人发现彼此都在等。她们约定：来不了就想办法告诉对方。家长提示：可以和孩子练习“如果临时有变化，怎么通知朋友”。'
     }
   ]

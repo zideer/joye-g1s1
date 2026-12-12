@@ -6,14 +6,14 @@ export default {
   category: 'school',
   keywords: ['星期', '假期', '分享日', '误会', '星期小火车'],
   summary:
-    '国庆假期前一天，佳宜兴冲冲带着分享日的玩具去上学。可李梓墨的观察本告诉她：今天才星期三。更糟的是，全班都知道了。',
+    '国庆假期前一天，佳宜兴冲冲带着分享日的玩具去上学。可张依菡的观察本告诉她：今天才星期三。更糟的是，全班都知道了。',
   cover: {
     src: 'images/stories/11.webp',
     alt: '班会课上，佳宜的发条小猴子在课桌上翻跟头，同学们笑得前仰后合',
     description:
-      '假期前的班会课：佳宜桌上放着一只发条小猴子，正在翻跟头；张一瀚伸手去接，王恒之笑得趴在桌上，李梓墨也忍不住笑；黑板上画着彩旗，陈老师在旁边微笑。',
+      '假期前的班会课：佳宜桌上放着一只发条小猴子，正在翻跟头；李子默伸手去接，王恒之笑得趴在桌上，张依菡也忍不住笑；黑板上画着彩旗，陈老师在旁边微笑。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, cheerful pre-holiday classroom scene in a Chinese first-grade class. On a desk, a small wind-up toy monkey is doing a somersault mid-air. Joye (shoulder-length black hair, yellow star hairpin, yellow pinafore dress) looks surprised and happy; Yihan (red sports jacket, spiky hair) reaches out to catch the monkey with a big grin; Hengzhi (orange rocket T-shirt, blue glasses) laughs with his head on the desk; Zimo (two low braids, lavender cardigan) smiles softly. A teacher with a low bun and beige cardigan stands by a blackboard decorated with simple colorful flags and paper shapes, no letters. Late September afternoon light, playful mood. No text, no letters, no words. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, cheerful pre-holiday classroom scene in a Chinese first-grade class. On a desk, a small wind-up toy monkey is doing a somersault mid-air. Joye (shoulder-length black hair, yellow star hairpin, yellow pinafore dress) looks surprised and happy; Zimo (red sports jacket, spiky hair) reaches out to catch the monkey with a big grin; Hengzhi (orange rocket T-shirt, blue glasses) laughs with his head on the desk; Yihan (two low braids, lavender cardigan) smiles softly. A teacher with a low bun and beige cardigan stands by a blackboard decorated with simple colorful flags and paper shapes, no letters. Late September afternoon light, playful mood. No text, no letters, no words. 4:3 composition, high quality."
   },
   body: [
     '今天早上，我特别高兴。',
@@ -27,9 +27,9 @@ export default {
     '“今天星期五呀，下午分享日。”我说。',
     '他奇怪地看着我：“今天是星期三。”',
     '“不可能。”我说，“明天就放假了，今天肯定是星期五。”',
-    '李梓墨回过头，翻开她的观察本，指给我看。上面写着：“9月30日，星期三，晴。”',
+    '张依菡回过头，翻开她的观察本，指给我看。上面写着：“9月30日，星期三，晴。”',
     '我愣住了。',
-    '张一瀚从后面探过头来：“你把星期三过成星期五啦？”',
+    '李子默从后面探过头来：“你把星期三过成星期五啦？”',
     '他的声音不小，旁边几个同学都听见了，笑了起来。',
     '我的脸一下子热了。原来今天才星期三。明天放假，是因为国庆节，不是因为到了星期五。',
     '我把小猴子往书包里塞，恨不得它从来没有来过。',
@@ -47,11 +47,11 @@ export default {
     '我点点头，把小猴子拿出来。',
     '我给它上了发条，放在桌上。小猴子“咔哒咔哒”翻了一个跟头，又一个，再一个。',
     '翻到第三个的时候，它翻下了桌子。',
-    '张一瀚猛地扑过去，双手一捞，把小猴子接住了。他自己差点摔倒，屁股撞在椅子上。',
+    '李子默猛地扑过去，双手一捞，把小猴子接住了。他自己差点摔倒，屁股撞在椅子上。',
     '“接住了！”他举着小猴子喊。',
     '全班鼓掌。',
     '王恒之说：“它比我的火山还不听话。”',
-    '李梓墨说：“但是它很可爱。”',
+    '张依菡说：“但是它很可爱。”',
     '放学回家，我把事情告诉了妈妈。妈妈笑得直不起腰。',
     '笑完，她拿来做手工剩下的彩纸，说：“我们做一列星期小火车吧。”',
     '我们剪了七节车厢，写上星期一到星期日，贴在墙上。每节车厢上有一个小口袋，口袋里放一个小夹子。',
@@ -65,7 +65,7 @@ export default {
     '大概吧。'
   ],
   reflection:
-    '我把星期三过成了星期五，带着玩具去上学。还好陈老师把最后十分钟变成了分享时间，张一瀚还接住了翻下桌的小猴子。妈妈说，日子可以画出来。我做了一列星期小火车，每天早上看看小夹子停在哪一节，就知道今天星期几了。',
+    '我把星期三过成了星期五，带着玩具去上学。还好陈老师把最后十分钟变成了分享时间，李子默还接住了翻下桌的小猴子。妈妈说，日子可以画出来。我做了一列星期小火车，每天早上看看小夹子停在哪一节，就知道今天星期几了。',
   questions: [
     {
       q: '佳宜为什么会把星期三当成星期五？',

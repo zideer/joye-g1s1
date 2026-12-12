@@ -11,9 +11,9 @@ export default {
     src: 'images/stories/08.webp',
     alt: '拼音课上佳宜站起来高高举手，碰翻了同桌的铅笔盒，铅笔滚了一地',
     description:
-      '语文课上，佳宜半站起来，右手举得笔直，表情又急又认真；王恒之的铅笔盒歪在桌边，铅笔和小尺滚落；张一瀚在后排笑，李梓墨担心地回头；陈老师在讲台上温和地看着。',
+      '语文课上，佳宜半站起来，右手举得笔直，表情又急又认真；王恒之的铅笔盒歪在桌边，铅笔和小尺滚落；李子默在后排笑，张依菡担心地回头；陈老师在讲台上温和地看着。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, lively Chinese first-grade classroom during a pinyin lesson. A six-year-old Chinese girl (Joye: shoulder-length black hair, yellow star hairpin, yellow pinafore dress) half-stands beside her desk with her right hand stretched very high, eager and nervous. Her deskmate's pencil case has tipped over, pencils and a small ruler rolling across the desk. The boy (Hengzhi: orange rocket T-shirt, round blue glasses, cowlick) looks surprised; a girl in front (Zimo: two low braids, lavender cardigan) turns back with a worried look; a boy behind (Yihan: red sports jacket) laughs loudly. A gentle teacher with a low bun and beige cardigan watches calmly from the front. Sunlit classroom, pinyin cards on the blackboard shown as simple colorful shapes without letters. No text, no letters, no words. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, lively Chinese first-grade classroom during a pinyin lesson. A six-year-old Chinese girl (Joye: shoulder-length black hair, yellow star hairpin, yellow pinafore dress) half-stands beside her desk with her right hand stretched very high, eager and nervous. Her deskmate's pencil case has tipped over, pencils and a small ruler rolling across the desk. The boy (Hengzhi: orange rocket T-shirt, round blue glasses, cowlick) looks surprised; a girl in front (Yihan: two low braids, lavender cardigan) turns back with a worried look; a boy behind (Zimo: red sports jacket) laughs loudly. A gentle teacher with a low bun and beige cardigan watches calmly from the front. Sunlit classroom, pinyin cards on the blackboard shown as simple colorful shapes without letters. No text, no letters, no words. 4:3 composition, high quality."
   },
   body: [
     '今天语文课学拼音，陈老师在黑板上画了一个圆圈。',
@@ -27,7 +27,7 @@ export default {
     '王恒之的铅笔盒从桌边翻了下去。铅笔、橡皮、尺子，还有他的宝贝放大镜，全滚到了地上。',
     '我的椅子也跟着“吱呀”一响，我一屁股坐回去，脸红得像一颗熟透的番茄。',
     '教室里一下子笑了。',
-    '张一瀚笑得最大声，整个人都快钻到桌子下面去了。李梓墨回过头，担心地看着我。王恒之张着嘴，看看地上的铅笔，又看看我。',
+    '李子默笑得最大声，整个人都快钻到桌子下面去了。张依菡回过头，担心地看着我。王恒之张着嘴，看看地上的铅笔，又看看我。',
     '我低着头，很想变成一只蚂蚁，从桌缝里爬走。',
     '陈老师没有笑。她等教室里安静下来，才说：“于佳宜，你刚才举手，是想回答问题，对吗？”',
     '我点点头。',
@@ -48,8 +48,8 @@ export default {
     '他把最后一支铅笔塞回盒子，说：“没关系。你刚才举手，像火箭发射。”',
     '“那你就是被火箭撞到的房子。”',
     '他笑了：“我的铅笔盒确实像地震了。”',
-    '李梓墨走过来，把一支捡到的铅笔放在王恒之桌上，又对我说：“你答对了。”',
-    '张一瀚也凑过来，学着我把手举得老高：“我也要当火箭手！”',
+    '张依菡走过来，把一支捡到的铅笔放在王恒之桌上，又对我说：“你答对了。”',
+    '李子默也凑过来，学着我把手举得老高：“我也要当火箭手！”',
     '他刚一抬手，自己的水壶“咚”地倒了。',
     '我们三个都笑了。',
     '放学回家，我站在镜子前面练习举手。手肘放在桌面上，手举到耳朵旁边，稳稳的。',

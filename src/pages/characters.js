@@ -41,13 +41,13 @@ const profile = (friend, index) => {
 const leafMap = [
   { name: '好奇', owner: '于佳宜', color: '#B98A3E', soft: '#FBF0D7' },
   { name: '行动', owner: '王恒之', color: '#4F7FA6', soft: '#E8F1F8' },
-  { name: '观察', owner: '李梓墨', color: '#7C649C', soft: '#F1EAF7' },
-  { name: '热情', owner: '张一瀚', color: '#B56C67', soft: '#FAE8E5' }
+  { name: '观察', owner: '张依菡', color: '#7C649C', soft: '#F1EAF7' },
+  { name: '热情', owner: '李子默', color: '#B56C67', soft: '#FAE8E5' }
 ];
 
 export const charactersPage = {
   title: '四叶草小队',
-  description: '认识于佳宜、王恒之、李梓墨、张一瀚，以及《于佳宜的成长日记》里的大人们与四叶草小队约定。',
+  description: '认识于佳宜、王恒之、张依菡、李子默，以及《于佳宜的成长日记》里的大人们与四叶草小队约定。',
   render: () => `
     <div class="page page--characters">
       <section class="characters-hero">

@@ -20,7 +20,7 @@ const scenes = [
 
 const targets = [
   { source: 'hero-home.png', output: 'hero/hero.webp', width: 1792, height: 1024 },
-  ...['joye', 'hengzhi', 'zimo', 'yihan'].map((id) => ({
+  ...['joye', 'hengzhi', 'yihan', 'zimo'].map((id) => ({
     source: `character-${id}.png`,
     output: `characters/${id}.webp`,
     width: 900,

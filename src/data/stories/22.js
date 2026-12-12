@@ -11,16 +11,16 @@ export default {
     src: 'images/stories/22.webp',
     alt: '佳宜站在讲台上讲故事，三个好朋友坐在第一排给她打气，窗外的阳光落在黑板上',
     description:
-      '一年级教室里，佳宜站在讲台前，双手握着一页画满小图的稿子，有点紧张；第一排的李梓墨悄悄比出四叶草手势，王恒之坐得笔直，张一瀚双手放在膝盖上努力当一棵“树”；陈老师站在窗边微笑。',
+      '一年级教室里，佳宜站在讲台前，双手握着一页画满小图的稿子，有点紧张；第一排的张依菡悄悄比出四叶草手势，王恒之坐得笔直，李子默双手放在膝盖上努力当一棵“树”；陈老师站在窗边微笑。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, a Chinese first-grade classroom story-sharing moment. Six-year-old Joye (yellow pinafore dress, star hairpin) stands at the podium holding a blank picture-story sheet, nervous but brave. In the front row, Zimo (two low braids, lavender cardigan) quietly makes a four-finger clover sign, Hengzhi (orange rocket T-shirt, blue glasses) sits upright, Yihan (red sports jacket, spiky hair) sits on his hands trying to stay still like a tree. The gentle teacher (low bun, beige cardigan, sage green dress) smiles by the sunny window. Autumn afternoon light, no text, no letters, no words. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, a Chinese first-grade classroom story-sharing moment. Six-year-old Joye (yellow pinafore dress, star hairpin) stands at the podium holding a blank picture-story sheet, nervous but brave. In the front row, Yihan (two low braids, lavender cardigan) quietly makes a four-finger clover sign, Hengzhi (orange rocket T-shirt, blue glasses) sits upright, Zimo (red sports jacket, spiky hair) sits on his hands trying to stay still like a tree. The gentle teacher (low bun, beige cardigan, sage green dress) smiles by the sunny window. Autumn afternoon light, no text, no letters, no words. 4:3 composition, high quality."
   },
   body: [
     '星期五下午，我们班有故事分享会。',
     '陈老师说，可以讲书上的故事，也可以讲自己的故事。谁想讲，就到讲台上讲。',
-    '张一瀚第一个举手。他讲恐龙，讲得很大声，连窗外的麻雀都飞走了。',
+    '李子默第一个举手。他讲恐龙，讲得很大声，连窗外的麻雀都飞走了。',
     '王恒之讲火箭。他说火箭要往后喷火，才能往前飞。他还用手比了一个很大的火。',
-    '李梓墨讲了一个关于小狐狸的故事。她的声音很轻，但是大家都听得很清楚。',
+    '张依菡讲了一个关于小狐狸的故事。她的声音很轻，但是大家都听得很清楚。',
     '我也准备了一个故事。故事叫《月亮跟着我回家》。',
     '昨天晚上，我在家里练了三遍。爸爸坐在沙发上当观众，听到一半就假装睡着，被妈妈拍醒了。',
     '可是现在，我的手放在桌子下面，像两块石头。',
@@ -28,16 +28,16 @@ export default {
     '我的手动了一下，又停住了。',
     '陈老师看了我一眼，没有点我的名字。',
     '分享会结束，我松了一口气，又有一点难过。',
-    '中午，李梓墨问我：“你不是准备了故事吗？”',
+    '中午，张依菡问我：“你不是准备了故事吗？”',
     '“我忘了。”我说。',
     '“你没忘。”她说，“你的稿子在你书包里，露出一只角。”',
     '我把稿子塞回去：“我怕讲到一半，忘了后面。”',
     '王恒之说：“忘了就往下编。反正他们也没听过。”',
     '“编不出来呢？”',
     '“那就看最后一排的墙。”他说，“墙不会笑你。”',
-    '张一瀚说：“你把我当成一棵树。我保证不动。”',
+    '李子默说：“你把我当成一棵树。我保证不动。”',
     '他刚说完就动了一下，我们都笑了。',
-    '李梓墨从本子上撕下一张纸，画了一片四叶草。',
+    '张依菡从本子上撕下一张纸，画了一片四叶草。',
     '她在四片叶子上写了我们四个人的名字，说：“这是勇气符。你紧张的时候，就摸一下。”',
     '我把四叶草放进口袋。',
     '下午上课前，陈老师问：“上午的故事分享，还有人想补上吗？”',
@@ -52,7 +52,7 @@ export default {
     '讲到“月亮走到梧桐路口”的时候，我的脑袋忽然空了。',
     '后面是什么？我一点也想不起来。',
     '我站在那里，听见自己的心跳。',
-    '我看见张一瀚坐得笔直，真的像一棵树。王恒之在看最后一排的墙，然后冲我点头。李梓墨把手放在桌子下面，比了一个四叶草。',
+    '我看见李子默坐得笔直，真的像一棵树。王恒之在看最后一排的墙，然后冲我点头。张依菡把手放在桌子下面，比了一个四叶草。',
     '我摸了摸口袋。',
     '然后我说：“月亮找不到我家，就躲进了我们教室的窗户里。”',
     '大家一起转头看窗户。',
@@ -63,9 +63,9 @@ export default {
     '陈老师带头鼓掌。',
     '“今天，我们教室里有一个月亮。”她说。',
     '我回到座位上，腿有点软。',
-    '张一瀚小声说：“你编得比原来好。”',
+    '李子默小声说：“你编得比原来好。”',
     '王恒之说：“这叫现场修改。”',
-    '李梓墨把四叶草收进她的本子，说下次还可以用。',
+    '张依菡把四叶草收进她的本子，说下次还可以用。',
     '放学的时候，陈老师问我：“下次还讲吗？”',
     '我想了想，说：“讲。不过我要准备两个结尾。”',
     '陈老师笑了：“那我准备两个月亮。”'
@@ -75,7 +75,7 @@ export default {
   questions: [
     {
       q: '佳宜为什么不敢上台？三个好朋友分别怎么帮她？',
-      a: '她怕讲到一半忘词，被大家笑。王恒之教她忘词就往下编、紧张就看最后一排的墙；张一瀚答应当她面前的一棵树；李梓墨画了写有四个人名字的四叶草勇气符。家长提示：可以和孩子聊聊“害怕时希望别人怎么帮”。'
+      a: '她怕讲到一半忘词，被大家笑。王恒之教她忘词就往下编、紧张就看最后一排的墙；李子默答应当她面前的一棵树；张依菡画了写有四个人名字的四叶草勇气符。家长提示：可以和孩子聊聊“害怕时希望别人怎么帮”。'
     },
     {
       q: '佳宜忘词以后做了什么？陈老师为什么说“教室里有一个月亮”？',

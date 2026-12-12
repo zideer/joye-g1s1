@@ -4,16 +4,16 @@ export default {
   date: '2026-09-18',
   chapter: 2,
   category: 'school',
-  keywords: ['橡皮', '侦探', '王恒之', '李梓墨', '张一瀚'],
+  keywords: ['橡皮', '侦探', '王恒之', '张依菡', '李子默'],
   summary:
-    '佳宜的兔子橡皮不见了。王恒之掏出放大镜，李梓墨画现场图，张一瀚到处问人——四个小孩的第一次“破案”，线索居然在一件外套里。',
+    '佳宜的兔子橡皮不见了。王恒之掏出放大镜，张依菡画现场图，李子默到处问人——四个小孩的第一次“破案”，线索居然在一件外套里。',
   cover: {
     src: 'images/stories/09.webp',
-    alt: '四个孩子蹲在课桌旁找橡皮，王恒之拿着放大镜，李梓墨在本子上画现场图',
+    alt: '四个孩子蹲在课桌旁找橡皮，王恒之拿着放大镜，张依菡在本子上画现场图',
     description:
-      '课间教室的“案发现场”：佳宜指着空空的铅笔盒，王恒之趴在地上用放大镜看橡皮屑，李梓墨蹲着画现场图，张一瀚举着一块橡皮大声询问；氛围像一场认真又好笑的侦探游戏。',
+      '课间教室的“案发现场”：佳宜指着空空的铅笔盒，王恒之趴在地上用放大镜看橡皮屑，张依菡蹲着画现场图，李子默举着一块橡皮大声询问；氛围像一场认真又好笑的侦探游戏。',
     prompt:
-      "Warm children's picture-book illustration, soft gouache and watercolor textures, playful detective scene in a Chinese first-grade classroom at recess. Four six-year-old children investigate a missing eraser: Joye (yellow pinafore dress, star hairpin) points at an empty pencil case; Hengzhi (orange rocket T-shirt, blue round glasses, cowlick) lies low with a magnifying glass examining eraser crumbs on the floor; Zimo (two low braids, lavender cardigan) crouches drawing a little scene map in her brown notebook; Yihan (red sports jacket, spiky hair) stands holding up a different eraser and asking everyone loudly. Desks, a fallen chair, warm sunlight, humorous mystery mood. No text, no letters, no words. 4:3 composition, high quality."
+      "Warm children's picture-book illustration, soft gouache and watercolor textures, playful detective scene in a Chinese first-grade classroom at recess. Four six-year-old children investigate a missing eraser: Joye (yellow pinafore dress, star hairpin) points at an empty pencil case; Hengzhi (orange rocket T-shirt, blue round glasses, cowlick) lies low with a magnifying glass examining eraser crumbs on the floor; Yihan (two low braids, lavender cardigan) crouches drawing a little scene map in her brown notebook; Zimo (red sports jacket, spiky hair) stands holding up a different eraser and asking everyone loudly. Desks, a fallen chair, warm sunlight, humorous mystery mood. No text, no letters, no words. 4:3 composition, high quality."
   },
   body: [
     '我有一块兔子橡皮。',
@@ -24,29 +24,29 @@ export default {
     '我急了：“我的橡皮丢了！”',
     '王恒之马上站起来：“别动！保护现场！”',
     '他从铅笔盒里掏出一个小放大镜，那是他最近随身携带的宝贝。',
-    '李梓墨也过来了。她拿出棕色本子，先画了一张我们课桌的地图，又在上面画了一个小圈：“橡皮最后出现的地方，是这里。”',
-    '张一瀚从后排冲过来：“我来搜查！”',
+    '张依菡也过来了。她拿出棕色本子，先画了一张我们课桌的地图，又在上面画了一个小圈：“橡皮最后出现的地方，是这里。”',
+    '李子默从后排冲过来：“我来搜查！”',
     '他太着急，转身的时候撞到椅子，椅子“哐当”倒在地上。陈老师抬起头，看了我们一眼。',
     '我们赶紧把椅子扶起来。',
     '王恒之趴在地上，用放大镜照来照去：“发现了！这里有白色的屑。”',
     '“橡皮屑！”我说。',
-    '李梓墨蹲下来看：“屑在桌子右边，一直延伸到过道。”',
-    '张一瀚马上跑到过道上，大声问：“谁看见一块兔子橡皮？白色的，有尾巴！”',
-    '旁边班的同学都从门口探头看我们。我恨不得把张一瀚的嘴捂住。',
+    '张依菡蹲下来看：“屑在桌子右边，一直延伸到过道。”',
+    '李子默马上跑到过道上，大声问：“谁看见一块兔子橡皮？白色的，有尾巴！”',
+    '旁边班的同学都从门口探头看我们。我恨不得把李子默的嘴捂住。',
     '“你小声一点。”我说。',
     '他压低声音，可还是很大：“谁——看——见——”',
-    '李梓墨沿着橡皮屑走，走到王恒之的椅子旁边，停住了。',
+    '张依菡沿着橡皮屑走，走到王恒之的椅子旁边，停住了。',
     '“线索到这里就没了。”她说。',
     '王恒之摸了摸自己的口袋，空的。他又翻了铅笔盒，也没有。',
     '“奇怪。”他说，“我明明只借了一会儿。”',
-    '这时候，张一瀚盯着他挂在椅背上的外套看。',
+    '这时候，李子默盯着他挂在椅背上的外套看。',
     '“你的外套下面，为什么鼓了一块？”',
     '王恒之把外套拿下来，摸了摸，眼睛一下子睁大了。',
     '他把手伸进外套下摆，摸呀摸，从夹层里掏出一个白色的、圆圆的东西。',
     '兔子橡皮。',
     '教室里安静了一下，然后我们四个人一起笑了。',
     '原来，王恒之的外套口袋破了一个小洞。他把橡皮放进口袋，橡皮顺着洞，掉进了外套的夹层里。',
-    '“它没有丢，”张一瀚宣布，“它只是搬家了。”',
+    '“它没有丢，”李子默宣布，“它只是搬家了。”',
     '王恒之把兔子橡皮放在我手里，耳朵都红了：“对不起。我赔你一块新的。”',
     '“不用啦。”我说。',
     '“要的。”他从铅笔盒里翻出一块星星形状的橡皮，塞给我，“这个给你。我姐姐给我的，我一直没舍得用。”',
@@ -55,22 +55,22 @@ export default {
     '“为什么？”',
     '“因为它是一块会钻山洞的橡皮，很厉害。”',
     '王恒之笑了。',
-    '李梓墨在她的本子上写下：“9月18日，兔子橡皮案，破了。”',
-    '张一瀚凑过去看：“你怎么不画我？我找得最卖力。”',
-    '李梓墨说：“我画了。这是你，嘴巴张得最大。”',
-    '张一瀚很满意。',
+    '张依菡在她的本子上写下：“9月18日，兔子橡皮案，破了。”',
+    '李子默凑过去看：“你怎么不画我？我找得最卖力。”',
+    '张依菡说：“我画了。这是你，嘴巴张得最大。”',
+    '李子默很满意。',
     '陈老师走过来，看了看我们，又看了看地上的橡皮屑：“案子破完了吗？”',
     '我们齐声说：“破了！”',
     '“那地把扫一下吧，小侦探们。”',
     '王恒之拿起扫帚，忽然说：“以后我们成立一个侦探队吧。”',
-    '李梓墨想了想：“侦探队要有名字。”',
-    '张一瀚马上说：“叫大嗓门侦探队！”',
+    '张依菡想了想：“侦探队要有名字。”',
+    '李子默马上说：“叫大嗓门侦探队！”',
     '我们三个一起说：“不要！”',
     '名字没有定下来，但是我们都记住了这一天。',
     '四个人一起找一块橡皮，比一个人找有意思多了。'
   ],
   reflection:
-    '我的兔子橡皮没有长腿，它只是钻进了王恒之的口袋洞。今天四个人一起找橡皮：李梓墨画地图，王恒之拿放大镜，张一瀚负责问，我负责紧张。原来一起找东西，比一个人找有意思。星星橡皮我也很喜欢。',
+    '我的兔子橡皮没有长腿，它只是钻进了王恒之的口袋洞。今天四个人一起找橡皮：张依菡画地图，王恒之拿放大镜，李子默负责问，我负责紧张。原来一起找东西，比一个人找有意思。星星橡皮我也很喜欢。',
   questions: [
     {
       q: '兔子橡皮最后是在哪里找到的？',
@@ -78,7 +78,7 @@ export default {
     },
     {
       q: '四个人在“破案”时分别做了什么？',
-      a: '王恒之当侦探用放大镜找线索，李梓墨画现场图做记录，张一瀚到处问人，佳宜提供线索。每个人做的事不一样，合起来才破了案。家长提示：和孩子聊聊合作时“我擅长什么”。'
+      a: '王恒之当侦探用放大镜找线索，张依菡画现场图做记录，李子默到处问人，佳宜提供线索。每个人做的事不一样，合起来才破了案。家长提示：和孩子聊聊合作时“我擅长什么”。'
     }
   ]
 };
