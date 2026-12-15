@@ -47,7 +47,7 @@ const leafMap = [
 
 export const charactersPage = {
   title: '四叶草小队',
-  description: '认识于佳宜、王恒之、张依菡、李子默，以及《于佳宜的成长日记》里的大人们与四叶草小队约定。',
+  description: '认识于佳宜、王恒之、张依菡、李子默，以及《佳宜时光》里的大人们与四叶草小队约定。',
   render: () => `
     <div class="page page--characters">
       <section class="characters-hero">

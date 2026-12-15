@@ -12,15 +12,15 @@ import { readCount } from '../utils/storage.js';
 const hero = () => `
   <section class="hero">
     <div class="hero__text">
-      <p class="eyebrow"><span class="eyebrow__line"></span>青禾小学 · 一年级（3）班 · 2026—2027</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>青禾小学 · 一年级（3）班</p>
       <h1 class="hero__title">你好，一年级！<br /><span class="hero__name">我是于佳宜。</span></h1>
-      <p class="hero__subtitle">这是我和三个好朋友，在小学一年级发生的35个小故事。</p>
+      <p class="hero__subtitle">这是我和三个好朋友，在小学一年级发生的 49 个小故事。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 打开我的成长日记</a>
         <button class="button button--ghost" type="button" data-random-story>${icon('shuffle')} 随机读一个故事</button>
       </div>
       <div class="hero__stats" aria-label="系列数据">
-        <div><strong>35</strong><span>篇成长日记</span></div>
+        <div><strong>49</strong><span>篇成长日记</span></div>
         <div><strong>5</strong><span>个故事章节</span></div>
         <div><strong>4</strong><span>个好朋友</span></div>
       </div>

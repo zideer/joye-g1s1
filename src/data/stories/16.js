@@ -1,7 +1,7 @@
 export default {
   id: 16,
   title: '李子默和他的三分钟计划',
-  date: '2026-10-13',
+  date: '2026-10-12',
   chapter: 2,
   category: 'growth',
   keywords: ['李子默', '计划', '坚持', '一分钟', '跳绳'],

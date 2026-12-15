@@ -86,7 +86,7 @@ const faqs = [
 
 export const aboutPage = {
   title: '关于这个系列',
-  description: '《于佳宜的成长日记》的创作手记：世界观、创作原则、G1-S1 目录、十二学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：世界观、创作原则、G1-S1 目录、十二学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -94,11 +94,11 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个普通女孩，<br />不普通的成长。</h1>
-            <p class="about-hero__lead">《于佳宜的成长日记》是一套原创中文儿童校园成长故事。第一册记录六岁女孩于佳宜在一年级上学期的 49 篇日记。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童校园成长故事。第一册记录六岁女孩于佳宜在一年级上学期的 49 篇日记。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} G1-S1 · 49 篇</span>
               <span>${icon('user')} 6—8 岁 · 亲子共读 / 独立阅读</span>
-              <span>${icon('clover')} 青禾小学 · 2026—2027 学年</span>
+              <span>${icon('clover')} 青禾小学 · 一年级（3）班</span>
             </div>
           </div>
           <figure class="about-hero__image">
@@ -122,7 +122,7 @@ export const aboutPage = {
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
-              <h3>2026—2027 学年</h3>
+              <h3>一年级上学期</h3>
               <p>故事从八月末的准备日开始，到一月最后一天结束。秋天开学，冬天收尾。日期、天气和课程都尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
@@ -133,7 +133,7 @@ export const aboutPage = {
           </div>
           <blockquote class="about-quote">
             “我们想记录的不是一个孩子如何变得优秀，而是一个孩子如何慢慢认识自己，也认识别人。”
-            <cite>——《于佳宜的成长日记》创作组</cite>
+            <cite>——《佳宜时光》创作组</cite>
           </blockquote>
         </section>
 
@@ -283,7 +283,7 @@ export const aboutPage = {
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
             <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。插画为原创 AI 生成画面，不使用任何已有出版物的插图或角色形象。</p>
-            <span>© ${site.copyrightYear} Joye's Little Big World 创作组</span>
+            <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>
       </div>
