@@ -13,6 +13,34 @@ const storyIdFromPath = (path) => {
   return match ? Number(match[1]) : null;
 };
 
+const writingTipsSection = (story) => {
+  const tips = story.writingTips;
+  if (!tips || !Array.isArray(tips.items) || tips.items.length === 0) return '';
+  return `
+    <section class="writing-tips" aria-labelledby="writing-title">
+      <div class="writing-tips__head">
+        <span class="writing-tips__icon">${icon('sparkle')}</span>
+        <div>
+          <p class="eyebrow"><span class="eyebrow__line"></span>写作小课堂</p>
+          <h2 id="writing-title">这一篇用了哪些写作技巧</h2>
+        </div>
+      </div>
+      <ul class="writing-tips__list">
+        ${tips.items
+          .map(
+            (item) => `<li>
+          <span class="writing-tips__name">${escapeHTML(item.name)}</span>
+          ${item.example ? `<blockquote class="writing-tips__example">${escapeHTML(item.example)}</blockquote>` : ''}
+          <p>${escapeHTML(item.note)}</p>
+        </li>`
+          )
+          .join('')}
+      </ul>
+      ${tips.takeaway ? `<p class="writing-tips__takeaway">${icon('leaf')} ${escapeHTML(tips.takeaway)}</p>` : ''}
+    </section>
+  `;
+};
+
 const pagerCard = (story, direction) => {
   if (!story) {
     if (direction === 'prev') {
@@ -120,6 +148,8 @@ export const storyPage = {
                 <p>${escapeHTML(story.reflection)}</p>
               </div>
             </section>
+
+            ${writingTipsSection(story)}
 
             <section class="qa-section" aria-labelledby="qa-title">
               <div class="qa-section__head">
