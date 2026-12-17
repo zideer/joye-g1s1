@@ -13,7 +13,7 @@ export const site = {
   repoName: 'joye-g1s1',
   ageRange: '6—8 岁 · 亲子共读 / 独立阅读',
   theme: '让每一次校园经历，都成为成长的一小步。',
-  motto: '六岁的九月，我在窗台上种下一颗小种子。'
+  motto: '窗台上，一颗小种子。'
 };
 
 const gradeNames = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级'];
