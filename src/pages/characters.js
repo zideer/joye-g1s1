@@ -123,7 +123,7 @@ export const charactersPage = {
             <ol class="rules-list">
               ${cloverRules.map((rule, index) => `<li><span>${String(index + 1).padStart(2, '0')}</span><p>${rule}</p></li>`).join('')}
             </ol>
-            <a class="text-link" href="#/stories/16">读《谁是队长》 ${icon('arrowRight')}</a>
+            <a class="text-link" href="#/stories/16">读《李子默和他的三分钟计划》 ${icon('arrowRight')}</a>
           </div>
         </section>
 
